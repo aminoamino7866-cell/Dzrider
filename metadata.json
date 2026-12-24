@@ -1,0 +1,6 @@
+{
+  "name": "DZ Rider - ديزاد رايدر",
+  "description": "لعبة دراجات نارية جزائرية ثلاثية الأبعاد بواقعية عالية عبر طريق الساحل بجاية وجيجل، صحراء الهقار تمنراست، وجسور قسنطينة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
